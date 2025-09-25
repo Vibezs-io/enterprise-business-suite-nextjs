@@ -9,7 +9,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "ENTERPRISE BUSINESS SUITE",
-  description: "Ultimate Enterprise Suite v4.0 - The Zoho Killer with 15+ integrated modules, AI-powered features, and enterprise-grade architecture",
+  description: "Ultimate Enterprise Suite v4.0 - Enhanced with CADIS Business Logic Intelligence",
 };
 
 export default function RootLayout({

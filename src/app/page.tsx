@@ -40,7 +40,7 @@ export default function HomePage() {
             🛒 ENTERPRISE BUSINESS SUITE
           </h1>
           <p className="text-xl mb-6">
-            Ultimate Enterprise Suite v4.0 - The Zoho Killer with 15+ integrated modules, AI-powered features, and enterprise-grade architecture
+            Ultimate Enterprise Suite v4.0 - Enhanced with CADIS Business Logic Intelligence
           </p>
           <div className="flex items-center justify-center space-x-4">
             <div className="bg-white/20 px-4 py-2 rounded-lg">
